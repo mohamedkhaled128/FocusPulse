@@ -1,4 +1,4 @@
-  # FocusPulse
+# FocusPulse
 ### Social Media Impact & Productivity Prediction System
 
 FocusPulse is a machine learning-powered web application designed to predict an individual's productivity level based on social media usage, digital habits, work patterns, and lifestyle factors.
